@@ -27,6 +27,12 @@ export default function AppTabs() {
           renderingMode="template"
         />
       </NativeTabs.Trigger>
+
+       <NativeTabs.Trigger name="new">
+        <NativeTabs.Trigger.Label>New</NativeTabs.Trigger.Label>
+      </NativeTabs.Trigger>
     </NativeTabs>
+
+    
   );
 }
