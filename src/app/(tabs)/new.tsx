@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useRef, useState, type ComponentRef } from 'react';
 import {
   Alert,
   Image,
@@ -9,7 +9,6 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
 import { useRouter } from 'expo-router';
 
 import { Button } from '@/components/button';
@@ -23,7 +22,7 @@ export default function NewEntry() {
   const theme = useTheme();
   const router = useRouter();
   const { session } = useAuth();
-  const bodyRef = useRef<TextInput>(null);
+  const bodyRef = useRef<ComponentRef<typeof TextInput>>(null);
 
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');

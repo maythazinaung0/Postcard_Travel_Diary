@@ -28,11 +28,13 @@ export default function AppTabs() {
         />
       </NativeTabs.Trigger>
 
-       <NativeTabs.Trigger name="new">
+      <NativeTabs.Trigger name="new">
         <NativeTabs.Trigger.Label>New</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          sf={{ default: 'plus.circle', selected: 'plus.circle.fill' }}
+          md="add_circle"
+        />
       </NativeTabs.Trigger>
     </NativeTabs>
-
-    
   );
 }
